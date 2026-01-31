@@ -1,0 +1,10 @@
+# Python compiled files
+__pycache__/
+*.pyc
+
+# VS code / Visual Studio
+.vs/
+*.sqlite
+
+# Virtual environment
+.venv/
